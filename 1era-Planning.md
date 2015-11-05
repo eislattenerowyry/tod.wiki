@@ -13,20 +13,16 @@
 
 ### Stories
 
-como __Usuario Registrado__
-
+__como__ Usuario Registrado  
 __quiero__ calificar positivamente a una propuesta
 
-como __Usuario Registrado__
-
+__como__ Usuario Registrado  
 __quiero__ calificar negativamente una propuesta
 
-como __Cualquier Usuario__
-
+__como__ Cualquier Usuario  
 __quiero__ al visualizar la propuesta ver la cantidad de calficaciones positivas y negativas, y el porcentaje de positivas (pulgar , estrella o lo que sea)
 
-como __Usuario Registrado__
-
+__como__ Usuario Registrado  
 __quiero__ poder calificar una sola vez la propuesta
 
 
