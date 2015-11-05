@@ -5,4 +5,4 @@
 * Heroku (pendiente)
 
 ### Resumen de Plannings: 
-+ __001__: (https://github.com/eislattenerowyry/tod/wiki/Planning-001
++ __001__: (https://github.com/eislattenerowyry/tod/wiki/Planning-001)
