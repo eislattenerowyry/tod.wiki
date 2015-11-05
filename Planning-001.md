@@ -38,10 +38,3 @@ __quiero__ poder calificar una sola vez la propuesta
 #### Recordatorio: 
 + Armarnos un template de mail contacto que contenga todos los links relevantes y el tag en el subject. [Aca dice como](http://email.about.com/od/gmailtips/qt/et_templates.htm)
 + Mail tag para la comunicación sobre el proyecto: __[TOD-Pablo]__
-
-#### Links relevantes: 
-
-+ [Repo](https://github.com/eislattenerowyry/tod/)
-+ [Issue tracker](https://waffle.io/eislattenerowyry/tod)
-+ [Wiki](https://github.com/eislattenerowyry/tod/wiki)
-+ [Travis](https://travis-ci.org/eislattenerowyry/tod)
