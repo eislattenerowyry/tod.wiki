@@ -1,33 +1,40 @@
-#Spike
-Spike de conocer la app (orientado a las stories)
+# Rsumen 1era Planning (04/11/2015)
 
-#Tests viejos
-Intentar estimar cuanto cuesta y determinar si queremos o no arreglarmlos
+## Asistentes
++ Pablo Suarez
++ Damian Lattenero
++ Daniel Wyrytowski
 
-#Stories
+## Resumen de temas que se tocaron
++ Problemas que encontramos con la preparación del ambiente local
++ Overview del sistema
++ Stories
++ Tareas a realizar
 
-como UR
+### Stories
+
+como Usuario Registrado
 quiero calificar positivamente a una propuesta
 
-como UR
+como Usuario Registrado
 quiero calificar negativamente una propuesta
 
-como cualquier usuario
+como Cualquier Usuario
 quiero al visualizar la propuesta ver la cantidad de calficaciones positivas y negativas, y el porcentaje de positivas (pulgar , estrella o lo que sea)
 
-como UR
+como Usuario Registrado
 quiero poder calificar una sola vez la propuesta
 
 
-#Tareas
-Estimar todo: stories y spike.
-Estimar la velocity.
-Armar un template de mail contacto 
+### Tareas a realizar
++ Hacer un Spike con el objetivo de conocer la app (orientado a las stories) dadas
++ Intentar estimar cuanto cuesta y determinar si queremos o no arreglar los tests que no pasan de los que venían con el proyecto.
++ Estimar la velocity.
++ Estimar las stories y determinar cuales hacemos. 
++ Comunicar todo lo anterior a Pablo por mail
++ Arreglar contacto con Pablo para la próxima planning (Miércoles a la noche vía skype?) 
 
-Mail tag: [TOD-Pablo]
-
-
-#Contacto próxima planning
-Arreglar fecha y horario.
-
-Miércoles noche ?  - Skype
+--------------------------------
+#### Recordatorio: 
++ Armarnos un template de mail contacto que contenga todos los links relevantes y el tag en el subject. 
++ Mail tag para la comunicación sobre el proyecto: [TOD-Pablo]
