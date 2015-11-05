@@ -13,17 +13,21 @@
 
 ### Stories
 
-como Usuario Registrado
-quiero calificar positivamente a una propuesta
+como __Usuario Registrado__
 
-como Usuario Registrado
-quiero calificar negativamente una propuesta
+__quiero__ calificar positivamente a una propuesta
 
-como Cualquier Usuario
-quiero al visualizar la propuesta ver la cantidad de calficaciones positivas y negativas, y el porcentaje de positivas (pulgar , estrella o lo que sea)
+como __Usuario Registrado__
 
-como Usuario Registrado
-quiero poder calificar una sola vez la propuesta
+__quiero__ calificar negativamente una propuesta
+
+como __Cualquier Usuario__
+
+__quiero__ al visualizar la propuesta ver la cantidad de calficaciones positivas y negativas, y el porcentaje de positivas (pulgar , estrella o lo que sea)
+
+como __Usuario Registrado__
+
+__quiero__ poder calificar una sola vez la propuesta
 
 
 ### Tareas a realizar
