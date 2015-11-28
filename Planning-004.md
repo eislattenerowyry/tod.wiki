@@ -15,19 +15,19 @@ Mostramos las funcionalidades implementadas hasta el momento.
 
 ### Stories a realizar en la 4ta iteración
 
-__como__  cualquier usuario 
+__como__  cualquier usuario  
 __quiero__ adjuntar archivos en una propuesta
 
-__Como__ usuario registrado 
+__Como__ usuario registrado  
 __quiero__ no ver el resultado de los votos hasta votar
 
-__Como__ usuario registrado 
+__Como__ usuario registrado  
 __quiero__ ver explícitamente el "caracter"  de mi voto en la propuesta
 
-__Como__  usuario registrado
+__Como__  usuario registrado  
 __quiero__ ver un botón "Modificar voto" en una propuesta que ya voté.
 
-__Como__ usuario registrado
+__Como__ usuario registrado  
 __quiero__ ver un botón "Modificar voto" en una propuesta que ya voté.
 
 
